@@ -1,0 +1,56 @@
+﻿
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Login</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link href="~/font-awesome/css/all.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+
+</head>
+<body>
+    <div style="width: 100px ; height : auto ; background-color: #F5F5F5">
+        <div class="container-fluid">
+            <span class="icon">
+                <i class="fa-solid fa-building-columns"></i>
+            </span>
+            <a class="navbar-brand" href="~/Home/Index">BankQuestion</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+    </div>
+
+    <div class="card w-50 m-auto">
+        <div class="card-header text-center">
+            Đăng nhập - Người dùng
+        </div>
+        <div class="card-body">
+            <form>
+                <div class="mb-3">
+                    <label for="exampleInputEmail1" class="form-label">Email</label>
+                    <input type="email" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp">
+                    <div id="emailHelp" class="form-text">Vui lòng không chia sẻ email của bạn với bất kỳ ai khác.</div>
+                </div>
+                <div class="mb-3">
+                    <label for="exampleInputPassword1" class="form-label">Mật khẩu</label>
+                    <input type="password" class="form-control" id="exampleInputPassword1">
+                </div>
+            </form>
+        </div>
+        <div class="card-footer text-center">
+            <button type="submit" class="btn btn-primary">
+                <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                Đăng nhập
+            </button>
+        </div>
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,128 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="row">
+    <div class="col-2">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Address</h5>
+                <p>Đây là trang web giúp quản trị câu hỏi</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-8">
+        <div id="carouselExampleCaptions" class="carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img style="height: 390px ;object-fit: cover" src="https://sc0.blr1.cdn.digitaloceanspaces.com/article/103192-hfgxefljxp-1539677299.jpg" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>First slide label</h5>
+                        <p>Some representative placeholder content for the first slide.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img style="height: 390px; object-fit: cover" src="https://oswaalbooks.com/cdn/shop/articles/IMPORTANCE-OF-QUESTION-BANKS--WHY-STUDENTS-NEED-QUESTION-BANK--Oswaal-Books-and-Learning-Pvt-Ltd-1683091503_1920x.jpg?v=1685773230" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Second slide label</h5>
+                        <p>Some representative placeholder content for the second slide.</p>
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img style="height: 390px; object-fit: cover" src="https://onlineexammaker.com/kb/wp-content/uploads/2020/09/15994634781-768x421.png" class="d-block w-100" alt="...">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h5>Third slide label</h5>
+                        <p>Some representative placeholder content for the third slide.</p>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+    </div>
+    <div class="col-2">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Address</h5>
+                <p>Đây là trang web giúp quản trị câu hỏi</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<main>
+    <section class="row" aria-labelledby="mainTitle">
+        <h1 id="mainTitle" class="text-center mb-4">Ngân Hàng Câu Hỏi</h1>
+        <p class="lead text-center">Hệ thống quản lý ngân hàng câu hỏi và tạo đề thi trắc nghiệm</p>
+    </section>
+
+    <div class="row mt-5 justify-content-center">
+        <section class="col-md-4 mb-4">
+            <div class="card h-100">
+                <div class="card-header bg-primary text-white">
+                    <h2 class="h4 mb-0">Quản Lý Câu Hỏi</h2>
+                </div>
+                <div class="card-body">
+                    <p>
+                        Tạo và quản lý các câu hỏi trắc nghiệm với nhiều mức độ khó khác nhau.
+                        Hỗ trợ cả câu hỏi văn bản và câu hỏi có hình ảnh.
+                    </p>
+                    <ul>
+                        <li>Tạo câu hỏi văn bản hoặc hình ảnh</li>
+                        <li>Phân loại theo mức độ khó</li>
+                        <li>Quản lý đáp án</li>
+                        <li>Tìm kiếm và lọc câu hỏi</li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <a class="btn btn-primary w-100" href="@Url.Action("Index", "Questions")">Quản Lý Câu Hỏi</a>
+                </div>
+            </div>
+        </section>
+        <section class="col-md-4 mb-4">
+            <div class="card h-100">
+                <div class="card-header bg-success text-white">
+                    <h2 class="h4 mb-0">Quản Lý Đề Thi</h2>
+                </div>
+                <div class="card-body">
+                    <p>
+                        Tạo và quản lý các đề thi từ ngân hàng câu hỏi có sẵn.
+                        Dễ dàng in đề thi để sử dụng.
+                    </p>
+                    <ul>
+                        <li>Tạo đề thi mới</li>
+                        <li>Thêm câu hỏi vào đề thi</li>
+                        <li>Sinh đề thi tự động</li>
+                        <li>In đề thi</li>
+                    </ul>
+                </div>
+                <div class="card-footer">
+                    <a class="btn btn-success w-100" href="@Url.Action("Index", "Exams")">Quản Lý Đề Thi</a>
+                </div>
+            </div>
+        </section>
+    </div>
+</main>
+
+<div>
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Address</h5>
+                <p>Đây là trang web giúp quản trị câu hỏi</p>
+            </div>
+        </div>
+</div>

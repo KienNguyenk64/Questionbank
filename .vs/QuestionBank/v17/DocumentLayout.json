@@ -1,0 +1,185 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\1LapTrinh.NET\\Onthi\\QuestionBank\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{87433B40-E94F-495D-AA5B-933BF6299BE7}|QuestionBank\\QuestionBank.csproj|f:\\1laptrinh.net\\onthi\\questionbank\\questionbank\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87433B40-E94F-495D-AA5B-933BF6299BE7}|QuestionBank\\QuestionBank.csproj|solutionrelative:questionbank\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87433B40-E94F-495D-AA5B-933BF6299BE7}|QuestionBank\\QuestionBank.csproj|f:\\1laptrinh.net\\onthi\\questionbank\\questionbank\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{87433B40-E94F-495D-AA5B-933BF6299BE7}|QuestionBank\\QuestionBank.csproj|solutionrelative:questionbank\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87433B40-E94F-495D-AA5B-933BF6299BE7}|QuestionBank\\QuestionBank.csproj|f:\\1laptrinh.net\\onthi\\questionbank\\questionbank\\views\\admin\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{87433B40-E94F-495D-AA5B-933BF6299BE7}|QuestionBank\\QuestionBank.csproj|solutionrelative:questionbank\\views\\admin\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87433B40-E94F-495D-AA5B-933BF6299BE7}|QuestionBank\\QuestionBank.csproj|f:\\1laptrinh.net\\onthi\\questionbank\\questionbank\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{87433B40-E94F-495D-AA5B-933BF6299BE7}|QuestionBank\\QuestionBank.csproj|solutionrelative:questionbank\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87433B40-E94F-495D-AA5B-933BF6299BE7}|QuestionBank\\QuestionBank.csproj|f:\\1laptrinh.net\\onthi\\questionbank\\questionbank\\views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{87433B40-E94F-495D-AA5B-933BF6299BE7}|QuestionBank\\QuestionBank.csproj|solutionrelative:questionbank\\views\\user\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87433B40-E94F-495D-AA5B-933BF6299BE7}|QuestionBank\\QuestionBank.csproj|f:\\1laptrinh.net\\onthi\\questionbank\\questionbank\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87433B40-E94F-495D-AA5B-933BF6299BE7}|QuestionBank\\QuestionBank.csproj|solutionrelative:questionbank\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87433B40-E94F-495D-AA5B-933BF6299BE7}|QuestionBank\\QuestionBank.csproj|f:\\1laptrinh.net\\onthi\\questionbank\\questionbank\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{87433B40-E94F-495D-AA5B-933BF6299BE7}|QuestionBank\\QuestionBank.csproj|solutionrelative:questionbank\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87433B40-E94F-495D-AA5B-933BF6299BE7}|QuestionBank\\QuestionBank.csproj|f:\\1laptrinh.net\\onthi\\questionbank\\questionbank\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87433B40-E94F-495D-AA5B-933BF6299BE7}|QuestionBank\\QuestionBank.csproj|solutionrelative:questionbank\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87433B40-E94F-495D-AA5B-933BF6299BE7}|QuestionBank\\QuestionBank.csproj|f:\\1laptrinh.net\\onthi\\questionbank\\questionbank\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87433B40-E94F-495D-AA5B-933BF6299BE7}|QuestionBank\\QuestionBank.csproj|solutionrelative:questionbank\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87433B40-E94F-495D-AA5B-933BF6299BE7}|QuestionBank\\QuestionBank.csproj|f:\\1laptrinh.net\\onthi\\questionbank\\questionbank\\questionbank.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{87433B40-E94F-495D-AA5B-933BF6299BE7}|QuestionBank\\QuestionBank.csproj|solutionrelative:questionbank\\questionbank.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\1LapTrinh.NET\\Onthi\\QuestionBank\\QuestionBank\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "QuestionBank\\Views\\Home\\Index.cshtml",
+              "ToolTip": "F:\\1LapTrinh.NET\\Onthi\\QuestionBank\\QuestionBank\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "QuestionBank\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T09:57:14.904Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "F:\\1LapTrinh.NET\\Onthi\\QuestionBank\\QuestionBank\\Views\\Admin\\Login.cshtml",
+              "RelativeDocumentMoniker": "QuestionBank\\Views\\Admin\\Login.cshtml",
+              "ToolTip": "F:\\1LapTrinh.NET\\Onthi\\QuestionBank\\QuestionBank\\Views\\Admin\\Login.cshtml",
+              "RelativeToolTip": "QuestionBank\\Views\\Admin\\Login.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T17:42:40.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "F:\\1LapTrinh.NET\\Onthi\\QuestionBank\\QuestionBank\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "QuestionBank\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "F:\\1LapTrinh.NET\\Onthi\\QuestionBank\\QuestionBank\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "QuestionBank\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T09:26:56.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\1LapTrinh.NET\\Onthi\\QuestionBank\\QuestionBank\\Program.cs",
+              "RelativeDocumentMoniker": "QuestionBank\\Program.cs",
+              "ToolTip": "F:\\1LapTrinh.NET\\Onthi\\QuestionBank\\QuestionBank\\Program.cs",
+              "RelativeToolTip": "QuestionBank\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T16:41:25.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "F:\\1LapTrinh.NET\\Onthi\\QuestionBank\\QuestionBank\\Views\\User\\Login.cshtml",
+              "RelativeDocumentMoniker": "QuestionBank\\Views\\User\\Login.cshtml",
+              "ToolTip": "F:\\1LapTrinh.NET\\Onthi\\QuestionBank\\QuestionBank\\Views\\User\\Login.cshtml",
+              "RelativeToolTip": "QuestionBank\\Views\\User\\Login.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAUwDEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T09:24:51.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "F:\\1LapTrinh.NET\\Onthi\\QuestionBank\\QuestionBank\\Views\\Home\\Login.cshtml",
+              "RelativeDocumentMoniker": "QuestionBank\\Views\\Home\\Login.cshtml",
+              "ToolTip": "F:\\1LapTrinh.NET\\Onthi\\QuestionBank\\QuestionBank\\Views\\Home\\Login.cshtml",
+              "RelativeToolTip": "QuestionBank\\Views\\Home\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-04T09:13:54.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "F:\\1LapTrinh.NET\\Onthi\\QuestionBank\\QuestionBank\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "QuestionBank\\Controllers\\HomeController.cs",
+              "ToolTip": "F:\\1LapTrinh.NET\\Onthi\\QuestionBank\\QuestionBank\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "QuestionBank\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:09:40.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "F:\\1LapTrinh.NET\\Onthi\\QuestionBank\\QuestionBank\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "QuestionBank\\Controllers\\AdminController.cs",
+              "ToolTip": "F:\\1LapTrinh.NET\\Onthi\\QuestionBank\\QuestionBank\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "QuestionBank\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T17:40:11.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "F:\\1LapTrinh.NET\\Onthi\\QuestionBank\\QuestionBank\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "QuestionBank\\Controllers\\UserController.cs",
+              "ToolTip": "F:\\1LapTrinh.NET\\Onthi\\QuestionBank\\QuestionBank\\Controllers\\UserController.cs",
+              "RelativeToolTip": "QuestionBank\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T09:23:03.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "QuestionBank.csproj",
+              "DocumentMoniker": "F:\\1LapTrinh.NET\\Onthi\\QuestionBank\\QuestionBank\\QuestionBank.csproj",
+              "RelativeDocumentMoniker": "QuestionBank\\QuestionBank.csproj",
+              "ToolTip": "F:\\1LapTrinh.NET\\Onthi\\QuestionBank\\QuestionBank\\QuestionBank.csproj",
+              "RelativeToolTip": "QuestionBank\\QuestionBank.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-04T10:06:59.709Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
